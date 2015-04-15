@@ -3,13 +3,13 @@ Path | Support | Description
 ----------|---------|---------
 /by_id/names| |
 /comments/article| |
-/controversial| |
+/controversial|⭕️|
 /duplicates/article| |
-/hot| |
+/hot|⭕️|
 /new|⭕️|
 /random| |
 /related/article| |
-/top| |
+/top|⭕️|
 /sort| |
 
 ###search
