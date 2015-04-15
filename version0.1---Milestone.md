@@ -13,13 +13,13 @@ Path | Support | Description
 /sort| |
 
 ###search
-Path | Support | Commit | Description
-----------|---------|---------|---------
+Path | Support | Description
+----------|---------|---------
 /search| |
 
 ###subreddits
-Path | Support | Commit | Description
-----------|---------|---------|---------
+Path | Support | Description
+----------|---------|---------
 /about/banned| |
 /about/contributors| |
 /about/moderators| |
