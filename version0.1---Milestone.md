@@ -44,11 +44,9 @@ Path | Support | Description
 /sticky| |
 /subreddits/employee| |
 /subreddits/gold| |
-/subreddits/mine/contributor| |
-/subreddits/mine/moderator| |
-/subreddits/mine/subscriber| |
-/subreddits/mine/where| |
+/subreddits/mine/contributor|⭕️|
+/subreddits/mine/moderator|⭕️|
+/subreddits/mine/subscriber|⭕️|
 /subreddits/new| |
 /subreddits/popular| |
 /subreddits/search| |
-/subreddits/where| |
