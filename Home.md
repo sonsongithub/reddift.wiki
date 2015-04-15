@@ -1,7 +1,7 @@
 ###account
-Path | Support | Description
-----------|---------|---------
-/api/v1/me| | |
+Path | Support | Commit | Description
+----------|---------|---------|---------
+/api/v1/me| ⭕️ | 732abee875272638e53cb42bae8c651085ab4e5e |
 /api/v1/me/blocked| | |
 /api/v1/me/friends| | |
 /api/v1/me/karma| | |
@@ -19,8 +19,8 @@ Path | Support | Commit | Description
 /captcha/iden| | |
 
 ###flair
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /api/clearflairtemplates| | |
 /api/deleteflair| | |
 /api/deleteflairtemplate| | |
@@ -34,14 +34,14 @@ Path | Support | Description
 /api/setflairenabled| | |
 
 ###reddit gold
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /api/v1/gold/gild/fullname| | |
 /api/v1/gold/give/username| | |
 
 ###links & comments
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /api/comment| | |
 /api/del| | |
 /api/editusertext| | |
@@ -63,22 +63,22 @@ Path | Support | Description
 /api/vote| | |
 
 ###listings
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /by_id/names| | |
 /comments/article| | |
 /controversial| | |
 /duplicates/article| | |
 /hot| | |
-/new| | |
+/new|⭕️| c65bd682b80b0a73739e146250d4eab0da467cc9 |
 /random| | |
 /related/article| | |
 /top| | |
 /sort| | |
 
 ###live threads
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /api/live/create| | |
 /api/live/thread/accept_contributor_invite| | |
 /api/live/thread/close_thread| | |
@@ -98,8 +98,8 @@ Path | Support | Description
 /live/thread/discussions| | |
 
 ###private messages
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /api/block| | |
 /api/compose| | |
 /api/read_all_messages| | |
@@ -112,8 +112,8 @@ Path | Support | Description
 /message/where| | |
 
 ###moderation
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /about/edited| | |
 /about/log| | |
 /about/modqueue| | |
@@ -132,8 +132,8 @@ Path | Support | Description
 /stylesheet| | |
 
 ###multis
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /api/filter/filterpath| | |
 /api/filter/filterpath/r/srname| | |
 /api/multi/copy| | |
@@ -145,13 +145,13 @@ Path | Support | Description
 /api/multi/multipath/r/srname| | |
 
 ###search
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /search| | |
 
 ###subreddits
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /about/banned| | |
 /about/contributors| | |
 /about/moderators| | |
@@ -186,8 +186,8 @@ Path | Support | Description
 /subreddits/where| | |
 
 ###users
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /api/friend| | |
 /api/setpermissions| | |
 /api/unfriend| | |
@@ -208,8 +208,8 @@ Path | Support | Description
 /user/username/where| | |
 
 ###wiki
-Path | Support | Description
-----------|---------|---------
+Path | Support | Commit | Description
+----------|---------|---------|---------
 /api/wiki/alloweditor/add| | |
 /api/wiki/alloweditor/del| | |
 /api/wiki/alloweditor/act| | |
