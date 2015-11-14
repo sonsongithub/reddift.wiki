@@ -25,14 +25,14 @@ Path | Info| Support
 ----------|---------|---------
 /sidebar|[reddit.com](https://www.reddit.com/dev/api#GET_sidebar)|No plan
 /r/subreddit/about/edit|[reddit.com](https://www.reddit.com/dev/api#GET_r_{subreddit}_about_edit)|No plan
-/r/subreddit/about|[reddit.com](https://www.reddit.com/dev/api#GET_r_{subreddit}_about)|No plan
+/r/subreddit/about|[reddit.com](https://www.reddit.com/dev/api#GET_r_{subreddit}_about)|ver 1.5
 /api/upload_sr_img|[reddit.com](https://www.reddit.com/dev/api#POST_api_upload_sr_img)|No plan
-/api/subreddits_by_topic|[reddit.com](https://www.reddit.com/dev/api#GET_api_subreddits_by_topic)|No plan
+/api/subreddits_by_topic|[reddit.com](https://www.reddit.com/dev/api#GET_api_subreddits_by_topic)|ver 1.5
 /api/subreddit_stylesheet|[reddit.com](https://www.reddit.com/dev/api#POST_api_subreddit_stylesheet)|No plan
-/api/submit_text|[reddit.com](https://www.reddit.com/dev/api#GET_api_submit_text)|No plan
+/api/submit_text|[reddit.com](https://www.reddit.com/dev/api#GET_api_submit_text)|ver 1.5
 /api/site_admin|[reddit.com](https://www.reddit.com/dev/api#POST_api_site_admin)|No plan
-/api/search_reddit_names|[reddit.com](https://www.reddit.com/dev/api#POST_api_search_reddit_names)|No plan
-/api/recommend/sr/srnames|[reddit.com](https://www.reddit.com/dev/api#GET_api_recommend_sr_{srnames})|No plan
+/api/search_reddit_names|[reddit.com](https://www.reddit.com/dev/api#POST_api_search_reddit_names)|ver 1.5
+/api/recommend/sr/srnames|[reddit.com](https://www.reddit.com/dev/api#GET_api_recommend_sr_{srnames})|ver 1.5
 /api/delete_sr_img|[reddit.com](https://www.reddit.com/dev/api#POST_api_delete_sr_img)|No plan
 /api/delete_sr_icon|[reddit.com](https://www.reddit.com/dev/api#POST_api_delete_sr_icon)|No plan
 /api/delete_sr_header|[reddit.com](https://www.reddit.com/dev/api#POST_api_delete_sr_header)|No plan
@@ -86,7 +86,7 @@ Path | Info| Support
 /api/set_subreddit_sticky|[reddit.com](https://www.reddit.com/dev/api#POST_api_set_subreddit_sticky)|No plan
 /api/set_contest_mode|[reddit.com](https://www.reddit.com/dev/api#POST_api_set_contest_mode)|No plan
 /api/sendreplies|[reddit.com](https://www.reddit.com/dev/api#POST_api_sendreplies)|No plan
-/api/editusertext|[reddit.com](https://www.reddit.com/dev/api#POST_api_editusertext)|No plan
+/api/editusertext|[reddit.com](https://www.reddit.com/dev/api#POST_api_editusertext)|ver 1.5
 
 ### flair
 Path | Info| Support 
