@@ -86,7 +86,7 @@ Path | Info| Support
 /api/set_subreddit_sticky|[reddit.com](https://www.reddit.com/dev/api#POST_api_set_subreddit_sticky)|No plan
 /api/set_contest_mode|[reddit.com](https://www.reddit.com/dev/api#POST_api_set_contest_mode)|No plan
 /api/sendreplies|[reddit.com](https://www.reddit.com/dev/api#POST_api_sendreplies)|No plan
-/api/editusertext|[reddit.com](https://www.reddit.com/dev/api#POST_api_editusertext)|ver 1.5
+/api/editusertext|[reddit.com](https://www.reddit.com/dev/api#POST_api_editusertext)|No plan
 
 ### flair
 Path | Info| Support 
